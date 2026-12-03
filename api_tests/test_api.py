@@ -7,7 +7,7 @@ def test_get_users():
         "https://jsonplaceholder.typicode.com/users"
     )
 
-    assert response.status_code == 200
+    assert response.status_code == 20
 
     users = response.json()
 
